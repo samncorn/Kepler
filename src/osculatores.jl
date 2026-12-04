@@ -136,7 +136,7 @@ function Cometary(state::Cartesian)
         E/sqrt(b)
     elseif e > 1
         H = 2atan(sqrt((e-1)/(e+1))*tan(f/2))
-        H/sqrt(b)
+        H/sqrt(-b)
     else # should be impossible (literally impossible) but the compiler prob doesn't know that
         throw("Invalid eccentricity (how'd you do that?)")
     end
