@@ -270,7 +270,6 @@ function lagrange_step_coefficients_with_stm(pos, vel, dt, gm, s)
         (
             I*(1 + f)
             + C*velf*transpose(acc0)
-            # + velf*transpose(acc0)
             + xf*transpose(M1)*x0
         ),
         I*g        - C*velf*transpose(vel)  + xf*transpose(M2)*x0,
